@@ -1,0 +1,2 @@
+NIMI = "Kennert"
+print(NIMI)
